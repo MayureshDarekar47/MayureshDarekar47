@@ -30,9 +30,9 @@ I’m a Computer Science & Engineering student passionate about **building real-
 | 📸 **Webcam** | Webcam application for camera testing, photo capture & video recording | [View Project](https://webcam-mayur.vercel.app/) |
 | 🔄 **ShareX** | Send text, files, photos & videos between devices | [View Project](https://sharex-mayur.vercel.app/) |
 | 🎧 **Sound Cast** | Share and sync music across devices in real time — Website & PWA | [View Project](https://sound-cast.vercel.app/) |
-| 📱 **Phone Remote** | Two-way remote control between Android and Linux — control Linux laptop from Android and Android phone from Linux Desktop App | [Android App](https://github.com/MayureshDarekar47/Linux-Control/releases/latest) • [Linux Install](https://github.com/MayureshDarekar47/Linux-Control) |](https://drive.google.com/file/d/1pvwZ0HT7YUZt-jWWdyGLAweJhdooC0QZ/view?usp=drive_link)
 | 📱 **CloneAPK** | Download APK and clone Android apps to create multiple app instances | [View Project](https://cloneapk.vercel.app/) |
 | 🔗 **HyprLink** | 	Android & Linux applications for remote Linux desktop control| |
+| 📱 **Phone Remote** | Two-way remote control between Android and Linux — control Linux laptop from Android and Android phone from Linux | [Download Android APK](https://drive.google.com/file/d/1pvwZ0HT7YUZt-jWWdyGLAweJhdooC0QZ/view?usp=drive_link) |
 ---
 
 ## 🎯 What I'm Working On
