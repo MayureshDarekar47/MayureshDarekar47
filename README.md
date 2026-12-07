@@ -32,7 +32,7 @@ I’m a Computer Science & Engineering student passionate about **building real-
 | 🎧 **Sound Cast** | Share and sync music across devices in real time — Website & PWA | [View Project](https://sound-cast.vercel.app/) |
 | 📱 **CloneAPK** | Download APK and clone Android apps to create multiple app instances | [View Project](https://cloneapk.vercel.app/) |
 | 🔗 **HyprLink** | 	Android & Linux applications for remote Linux desktop control| |
-| 🖥️ **Phone Remote** | Remote control between Android & Linux | [🐧 Linux Install](https://github.com/MayureshDarekar47/Linux-Phone-Remote#readme) · [📱 Android APK](https://drive.google.com/file/d/1pvwZ0HT7YUZt-jWWdyGLAweJhdooC0QZ/view?usp=drive_link) |
+| 🖥️ **Phone Remote** | Control your Linux laptop from Android and your Android phone from Linux | [Linux](https://github.com/MayureshDarekar47/Linux-Phone-Remote#readme) · [APK](https://drive.google.com/file/d/1pvwZ0HT7YUZt-jWWdyGLAweJhdooC0QZ/view?usp=drive_link) |
 ---
 
 ## 🎯 What I'm Working On
