@@ -23,7 +23,7 @@ I’m a Computer Science & Engineering student passionate about **building real-
 | Project | Description | Links |
 | --- | --- | --- |
 | 🤖 **OneHub AI** | AI-powered web platform and intelligent workspace | [View&nbsp;Project](http://onehub-ai.vercel.app/) |
-| 🛕 **Hanuman Mandir Darekarwadi** | Temple information, events, gallery, aarti & community website | [View&nbsp;Project](https://hanuman-mandir-darekarwadi.vercel.app/) |
+| 🛕&nbsp;**Hanuman&nbsp;Mandir&nbsp;Darekarwadi** | Temple information, events, gallery, aarti & community website | [View&nbsp;Project](https://hanuman-mandir-darekarwadi.vercel.app/) |
 | 🌐 **Mayuresh Portfolio** | Personal portfolio and developer profile | [View&nbsp;Project](https://mayureshdarekar.netlify.app/) |
 | 📍 **Location Tracker** | Location sharing and tracking application | [View&nbsp;Project](https://location-trackerkali.netlify.app/) |
 | 🎵 **Vibe Stream** | Modern music streaming and playlist web application | [View&nbsp;Project](https://music-app-mayur.vercel.app/) |
