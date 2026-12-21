@@ -22,18 +22,18 @@ I’m a Computer Science & Engineering student passionate about **building real-
 
 | Project | Description | Links |
 | --- | --- | --- |
-| 🤖 **OneHub AI** | AI-powered web platform and intelligent workspace | [View Project](http://onehub-ai.vercel.app/) |
-| 🛕 **Hanuman Mandir Darekarwadi** | Temple information, events, gallery, aarti & community website | [View Project](https://hanuman-mandir-darekarwadi.vercel.app/) |
-| 🌐 **Mayuresh Portfolio** | Personal portfolio and developer profile | [View Project](https://mayureshdarekar.netlify.app/) |
-| 📍 **Location Tracker** | Location sharing and tracking application| [View Project](https://location-trackerkali.netlify.app/) |
-| 🎵 **Vibe Stream** | Modern music streaming and playlist web application | [View Project](https://music-app-mayur.vercel.app/) |
-| 📸 **Webcam** | Webcam application for camera testing, photo capture & video recording | [View Project](https://webcam-mayur.vercel.app/) |
-| 🔄 **ShareX** | Send text, files, photos & videos between devices | [View Project](https://sharex-mayur.vercel.app/) |
-| 🎧 **Sound Cast** | Share and sync music across devices in real time — Website & PWA | [View Project](https://sound-cast.vercel.app/) |
-| 📱 **CloneAPK** | Download APK and clone Android apps to create multiple app instances | [View Project](https://cloneapk.vercel.app/) |
-| 🖥️ **Linux Remote** | Android & Linux applications for remote Linux desktop control| [Linux](https://github.com/MayureshDarekar47/Linux-Phone-Remote#readme)  * [APP](https://drive.google.com/file/d/1pvwZ0HT7YUZt-jWWdyGLAweJhdooC0QZ/view?usp=drive_link) |
----
+| 🤖 **OneHub AI** | AI-powered web platform and intelligent workspace | [View&nbsp;Project](http://onehub-ai.vercel.app/) |
+| 🛕 **Hanuman Mandir Darekarwadi** | Temple information, events, gallery, aarti & community website | [View&nbsp;Project](https://hanuman-mandir-darekarwadi.vercel.app/) |
+| 🌐 **Mayuresh Portfolio** | Personal portfolio and developer profile | [View&nbsp;Project](https://mayureshdarekar.netlify.app/) |
+| 📍 **Location Tracker** | Location sharing and tracking application | [View&nbsp;Project](https://location-trackerkali.netlify.app/) |
+| 🎵 **Vibe Stream** | Modern music streaming and playlist web application | [View&nbsp;Project](https://music-app-mayur.vercel.app/) |
+| 📸 **Webcam** | Webcam application for camera testing, photo capture & video recording | [View&nbsp;Project](https://webcam-mayur.vercel.app/) |
+| 🔄 **ShareX** | Send text, files, photos & videos between devices | [View&nbsp;Project](https://sharex-mayur.vercel.app/) |
+| 🎧 **Sound Cast** | Share and sync music across devices in real time — Website & PWA | [View&nbsp;Project](https://sound-cast.vercel.app/) |
+| 📱 **CloneAPK** | Download APK and clone Android apps to create multiple app instances | [View&nbsp;Project](https://cloneapk.vercel.app/) |
+| 🖥️ **Linux Remote** | Android & Linux applications for remote Linux desktop control | [Linux](https://github.com/MayureshDarekar47/Linux-Phone-Remote#readme)&nbsp;•&nbsp;[APP](https://drive.google.com/file/d/1pvwZ0HT7YUZt-jWWdyGLAweJhdooC0QZ/view?usp=drive_link) |
 
+---
 ## 🎯 What I'm Working On
 
 * ☕ Learning **Java**
