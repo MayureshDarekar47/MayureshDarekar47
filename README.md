@@ -31,7 +31,7 @@ I’m a Computer Science & Engineering student passionate about **building real-
 | 🔄 **ShareX** | Send text, files, photos & videos between devices | [View&nbsp;Project](https://sharex-mayur.vercel.app/) |
 | 🎧 **Sound Cast** | Share and sync music across devices in real time — Website & PWA | [View&nbsp;Project](https://sound-cast.vercel.app/) |
 | 📱 **CloneAPK** | Download APK and clone Android apps to create multiple app instances | [View&nbsp;Project](https://cloneapk.vercel.app/) |
-| 🖥️ **Linux Remote** | Android & Linux applications for remote Linux desktop control | [Linux](https://github.com/MayureshDarekar47/Linux-Phone-Remote#readme)&nbsp;•&nbsp;[APP](https://drive.google.com/file/d/1pvwZ0HT7YUZt-jWWdyGLAweJhdooC0QZ/view?usp=drive_link) |
+| 🖥️ **Linux Remote** | Android & Linux applications for remote Linux desktop control | [Linux](https://github.com/MayureshDarekar47/Linux-Phone-Remote#readme)&nbsp;•&nbsp;[APP](https://drive.google.com/file/d/1zTOMLEjvNr09vqTKnCxy6grCWJyaFJPf/view?usp=drive_link) |
 
 ---
 ## 🎯 What I'm Working On
